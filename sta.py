@@ -27,7 +27,7 @@ def procesar_carpeta(path, recursivo=False):
                 procesar_carpeta(ruta_item, recursivo=True)
 
 def main():
-    parser = argparse.ArgumentParser(description="Ordena ficheros alfabéticamente y actualiza fechas.")
+    parser = argparse.ArgumentParser(description="Ordena ficheros alfabÃ©ticamente y actualiza fechas.")
     parser.add_argument("-r", "--recursive", action="store_true", help="Procesar recursivamente subcarpetas")
     args = parser.parse_args()
 
