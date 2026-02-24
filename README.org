@@ -1,0 +1,8 @@
+* Sort Time Alpha
+Es una pequeña utilidad que ordena los ficheros alfabeticamente y actualiza las marcas de tiemp correspondientemente.
+
+** Uso
+sta
+
+*** Parametros
+- -r, --recursive Actualiza los archivos de forma recursiva
